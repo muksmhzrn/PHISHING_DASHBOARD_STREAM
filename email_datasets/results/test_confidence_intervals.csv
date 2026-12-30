@@ -1,0 +1,4 @@
+model,accuracy,acc_95%_CI,phishing_recall,recall_95%_CI,errors
+Random Forest,0.9576,0.9478 to 0.9674,0.9557,0.9411 to 0.9699,65
+BERT-base,0.9824,0.9759 to 0.9889,0.9817,0.9718 to 0.9908,27
+RoBERTa-base,0.9811,0.9739 to 0.9870,0.987,0.9789 to 0.9947,29

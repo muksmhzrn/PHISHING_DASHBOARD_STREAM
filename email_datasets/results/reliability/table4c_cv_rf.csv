@@ -1,0 +1,6 @@
+model,fold,train emails,held-out emails,accuracy,macro_f1
+Random Forest,1,7177,1795,0.9543,0.9543
+Random Forest,2,7177,1795,0.9571,0.9571
+Random Forest,3,7178,1794,0.947,0.947
+Random Forest,4,7178,1794,0.961,0.961
+Random Forest,5,7178,1794,0.9537,0.9537

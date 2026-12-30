@@ -1,0 +1,4 @@
+model,successful attacks,mean % words changed,median % words changed,mean queries,mean similarity,"ASR, meaning kept (sim >= 0.8) (%)",% successes inserting an Enron topic word
+Random Forest,333,10.5,11.3,825,0.908,40.4,20.1
+BERT-base,399,9.3,8.6,617,0.845,38.9,5.0
+RoBERTa-base,495,11.1,11.1,727,0.825,41.9,5.7

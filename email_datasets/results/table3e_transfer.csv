@@ -1,0 +1,19 @@
+attack made against,evaluated on,attacked emails,detected as phishing (%),"detected, meaning-kept only (%)"
+Random Forest,Random Forest,333,21.9,22.0
+Random Forest,Random Forest (adv. trained),333,96.7,96.3
+Random Forest,BERT-base,333,83.5,85.1
+Random Forest,BERT-base (adv. trained),333,98.5,98.3
+Random Forest,RoBERTa-base,333,96.1,95.9
+Random Forest,RoBERTa-base (adv. trained),333,98.8,98.6
+BERT-base,Random Forest,399,91.2,90.8
+BERT-base,Random Forest (adv. trained),399,93.7,93.2
+BERT-base,BERT-base,399,0.0,0.0
+BERT-base,BERT-base (adv. trained),399,98.0,98.0
+BERT-base,RoBERTa-base,399,94.5,93.5
+BERT-base,RoBERTa-base (adv. trained),399,97.5,97.3
+RoBERTa-base,Random Forest,495,92.5,91.2
+RoBERTa-base,Random Forest (adv. trained),495,93.5,92.4
+RoBERTa-base,BERT-base,495,80.0,79.5
+RoBERTa-base,BERT-base (adv. trained),495,97.2,96.8
+RoBERTa-base,RoBERTa-base,495,0.0,0.0
+RoBERTa-base,RoBERTa-base (adv. trained),495,96.2,95.0

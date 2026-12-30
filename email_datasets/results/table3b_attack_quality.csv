@@ -1,0 +1,7 @@
+model,attempted,successful,ASR (%),"ASR, meaning kept (sim >= 0.8) (%)",mean similarity of successes,mean words changed (successes),mean % words changed (successes),mean queries (successes),successes that are exact 0.50 ties,ASR if ties count as detected (%),emails within 512 tokens (attempted),ASR on emails within 512 tokens (%)
+Random Forest,732,333,45.5,40.4,0.908,14.6,10.5,825,73,35.5,721,44.7
+Random Forest (adv. trained),729,138,18.9,17.3,0.911,14.2,9.9,929,51,11.9,719,17.9
+BERT-base,753,399,53.0,38.9,0.845,11.2,9.3,617,1,52.9,741,52.9
+BERT-base (adv. trained),759,82,10.8,8.4,0.858,12.1,10.3,821,0,10.8,747,10.7
+RoBERTa-base,757,495,65.4,41.9,0.825,14.2,11.1,727,0,65.4,746,65.1
+RoBERTa-base (adv. trained),756,175,23.1,16.0,0.845,19.0,12.3,1001,0,23.1,744,22.4

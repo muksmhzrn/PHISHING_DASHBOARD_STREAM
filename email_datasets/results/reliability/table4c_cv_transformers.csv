@@ -1,0 +1,11 @@
+model,fold,train emails,held-out emails,accuracy,macro_f1,epochs_run,best_checkpoint,minutes
+BERT-base,1,6459,1795,0.9794,0.9794,3,checkpoint-1212,8.8
+BERT-base,2,6459,1795,0.9766,0.9766,2,checkpoint-404,5.4
+BERT-base,3,6460,1794,0.9771,0.9771,3,checkpoint-1212,8.7
+BERT-base,4,6460,1794,0.9727,0.9727,2,checkpoint-404,5.6
+BERT-base,5,6460,1794,0.9766,0.9766,3,checkpoint-808,10.1
+RoBERTa-base,1,6459,1795,0.9794,0.9794,3,checkpoint-808,9.9
+RoBERTa-base,2,6459,1795,0.9738,0.9738,2,checkpoint-404,6.6
+RoBERTa-base,3,6460,1794,0.9783,0.9783,3,checkpoint-1212,10.2
+RoBERTa-base,4,6460,1794,0.9844,0.9844,3,checkpoint-808,8.8
+RoBERTa-base,5,6460,1794,0.9716,0.9716,2,checkpoint-404,6.3

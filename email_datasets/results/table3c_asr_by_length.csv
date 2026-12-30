@@ -1,0 +1,19 @@
+model,length,attempted,ASR (%)
+Random Forest,<=100 words,360,38.3
+Random Forest,101-300 words,329,48.6
+Random Forest,>300 words,43,81.4
+Random Forest (adv. trained),<=100 words,358,14.2
+Random Forest (adv. trained),101-300 words,328,21.3
+Random Forest (adv. trained),>300 words,43,39.5
+BERT-base,<=100 words,376,52.9
+BERT-base,101-300 words,333,52.6
+BERT-base,>300 words,44,56.8
+BERT-base (adv. trained),<=100 words,379,12.1
+BERT-base (adv. trained),101-300 words,336,9.2
+BERT-base (adv. trained),>300 words,44,11.4
+RoBERTa-base,<=100 words,380,55.0
+RoBERTa-base,101-300 words,334,73.7
+RoBERTa-base,>300 words,43,93.0
+RoBERTa-base (adv. trained),<=100 words,378,17.2
+RoBERTa-base (adv. trained),101-300 words,334,26.6
+RoBERTa-base (adv. trained),>300 words,44,47.7

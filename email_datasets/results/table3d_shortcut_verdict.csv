@@ -1,0 +1,4 @@
+model,extra FP increase of adv. trained model (points),"changed legitimate: original right, adv. wrong","original wrong, adv. right",McNemar p,shortcut evidence
+Random Forest,0.91,18,1,7.63e-05,no
+BERT-base,1.3,22,4,0.000534,no
+RoBERTa-base,1.17,12,5,0.143,no

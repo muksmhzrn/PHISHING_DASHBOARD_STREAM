@@ -1,0 +1,4 @@
+model,phishing emails attacked,clean accuracy,attacked accuracy,clean macro-F1,attacked macro-F1,degradation (macro-F1 points),degradation (% of clean F1),clean phishing recall,attacked phishing recall,attack success rate (%),McNemar p (clean vs attacked),significant drop (0.05),status
+Random Forest,767,0.9576,0.7405,0.9576,0.7275,23.02,24.0,0.9557,0.5215,45.5,1.1e-100,yes,complete
+BERT-base,767,0.9824,0.7223,0.9824,0.702,28.04,28.5,0.9817,0.4615,53.0,1.5e-120,yes,complete
+RoBERTa-base,767,0.9811,0.6584,0.9811,0.6203,36.08,36.8,0.987,0.3416,65.4,2.0e-149,yes,complete

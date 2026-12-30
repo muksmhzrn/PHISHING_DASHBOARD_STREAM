@@ -1,0 +1,4 @@
+model A,model B,"A right, B wrong","A wrong, B right",p-value,p (Bonferroni x3),significant (0.05)
+Random Forest,BERT-base,11,49,0.0,0.0,yes
+Random Forest,RoBERTa-base,14,50,0.0,0.0,yes
+BERT-base,RoBERTa-base,15,13,0.8506,1.0,no

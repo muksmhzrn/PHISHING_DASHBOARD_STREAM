@@ -1,0 +1,4 @@
+model,main split test accuracy,CV folds done,CV accuracy mean,CV accuracy std (points),CV macro-F1 mean,learning-curve sizes done,test accuracy at 20% data,test accuracy at 100% data
+Random Forest,0.9576,5,0.9546,0.51,0.9546,5,0.9329,0.9583
+BERT-base,0.9824,5,0.9765,0.24,0.9765,5,0.9609,0.9824
+RoBERTa-base,0.9811,5,0.9775,0.5,0.9775,5,0.9557,0.9798

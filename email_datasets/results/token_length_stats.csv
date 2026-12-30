@@ -1,0 +1,7 @@
+tokenizer,group,median tokens,95th percentile,emails over 512 tokens,% truncated
+BERT (WordPiece),all emails,120,600,700,6.7
+BERT (WordPiece),legitimate,118,837,579,11.0
+BERT (WordPiece),phishing,120,405,121,2.3
+RoBERTa (BPE),all emails,118,600,686,6.5
+RoBERTa (BPE),legitimate,118,844,572,10.9
+RoBERTa (BPE),phishing,118,390,114,2.2
